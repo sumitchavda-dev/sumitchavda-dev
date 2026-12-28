@@ -3,23 +3,23 @@
 <h3 align="center">Data Center Technical Support Engineer & Infrastructure Engineer from Ahmedabad, India</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sumeetchavda22-max&label=Profile%20views&color=0e75b6&style=flat" alt="sumeetchavda22-max" />
+  <img src="https://komarev.com/ghpvc/?username=sumitchavda-dev&label=Profile%20views&color=0e75b6&style=flat" alt="sumitchavda-dev" />
 </p>
 
 I work with servers, virtualization, networking, and monitoring systems — and I build clean dashboards and web tools that make daily operations faster, safer, and easier. I love automation, practical technology, and turning manual work into simple systems.
 
 - 🔭 I'm currently working on **Server Monitoring Tools and Operations Dashboards**
 - 🌱 I'm currently exploring **AI Automation, Voice Assistants, and Smart-City Systems**
-- 👨‍💻 Check out my portfolio project: **[portfolio](https://github.com/sumeetchavda22-max/portfolio)**
+- 👨‍💻 Check out my portfolio project: **[portfolio](https://github.com/sumitchavda-dev/portfolio)**
 - 💬 Ask me about **Linux Servers, Windows Server, Hyper-V, Networking, and Monitoring**
-- 📫 How to reach me: **[GitHub](https://github.com/sumeetchavda22-max)** or **[YouTube](https://www.youtube.com/@KahaniBaakiHaiStory)**
+- 📫 How to reach me: **[GitHub](https://github.com/sumitchavda-dev)** or **[YouTube](https://www.youtube.com/@KahaniBaakiHaiStory)**
 - ⚡ Fun fact: **I turn repeated manual server tasks into automation**
 
 ### Socials:
 
 <p align="left">
-  <a href="https://github.com/sumeetchavda22-max" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/sumeetchavda22-max/portfolio" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-0A1931?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/sumitchavda-dev" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/sumitchavda-dev/portfolio" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-0A1931?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.youtube.com/@KahaniBaakiHaiStory" target="blank"><img align="center" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
@@ -60,17 +60,17 @@ I work with servers, virtualization, networking, and monitoring systems — and 
 
 ### Featured Projects:
 
-- **[Portfolio](https://github.com/sumeetchavda22-max/portfolio)** — Infrastructure-themed personal portfolio with interactive topology visualization, professional timeline, and project case studies. `Next.js` `TypeScript` `Tailwind CSS`
-- **[Smart Expense & Loan Manager](https://github.com/sumeetchavda22-max/smart-expense-loan-manager)** — Mobile-first, on-device personal finance PWA for expenses, salary, loans, EMIs, credit cards, reminders, and reports. `React` `TypeScript` `IndexedDB` `PWA`
+- **[Portfolio](https://github.com/sumitchavda-dev/portfolio)** — Infrastructure-themed personal portfolio with interactive topology visualization, professional timeline, and project case studies. `Next.js` `TypeScript` `Tailwind CSS`
+- **[Smart Expense & Loan Manager](https://github.com/sumitchavda-dev/smart-expense-loan-manager)** — Mobile-first, on-device personal finance PWA for expenses, salary, loans, EMIs, credit cards, reminders, and reports. `React` `TypeScript` `IndexedDB` `PWA`
 
 ### GitHub Stats:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumeetchavda22-max&show_icons=true&theme=tokyonight&hide_border=true" alt="Sumit Chavda GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sumitchavda-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Sumit Chavda GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetchavda22-max&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitchavda-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
